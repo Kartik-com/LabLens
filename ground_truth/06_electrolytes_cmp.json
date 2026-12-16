@@ -1,0 +1,59 @@
+{
+  "patient_info_present": true,
+  "results": [
+    {
+      "test_name": "Sodium",
+      "value": 131.0,
+      "unit": "mmol/L",
+      "ref_low": 135.0,
+      "ref_high": 145.0,
+      "raw_text": "Sodium 131 mmol/L 135 - 145",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "Potassium",
+      "value": 5.4,
+      "unit": "mmol/L",
+      "ref_low": 3.5,
+      "ref_high": 5.1,
+      "raw_text": "Potassium 5.4 mmol/L 3.5 - 5.1",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "Chloride",
+      "value": 101.0,
+      "unit": "mmol/L",
+      "ref_low": 98.0,
+      "ref_high": 107.0,
+      "raw_text": "Chloride 101 mmol/L 98 - 107",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "Carbon Dioxide (CO2)",
+      "value": 24.0,
+      "unit": "mmol/L",
+      "ref_low": 22.0,
+      "ref_high": 29.0,
+      "raw_text": "Carbon Dioxide (CO2) 24 mmol/L 22 - 29",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "BUN",
+      "value": 28.0,
+      "unit": "mg/dL",
+      "ref_low": 7.0,
+      "ref_high": 20.0,
+      "raw_text": "BUN 28 mg/dL 7 - 20",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "Calcium",
+      "value": 9.4,
+      "unit": "mg/dL",
+      "ref_low": 8.5,
+      "ref_high": 10.2,
+      "raw_text": "Calcium 9.4 mg/dL 8.5 - 10.2",
+      "expected_flag": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "patient_info_present": true,
+  "results": [
+    {
+      "test_name": "ALT (SGPT)",
+      "value": 84.0,
+      "unit": "U/L",
+      "ref_low": 7.0,
+      "ref_high": 56.0,
+      "raw_text": "ALT (SGPT) 84 U/L 7 - 56",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "AST (SGOT)",
+      "value": 62.0,
+      "unit": "U/L",
+      "ref_low": 10.0,
+      "ref_high": 40.0,
+      "raw_text": "AST (SGOT) 62 U/L 10 - 40",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "Alkaline Phosphatase",
+      "value": 92.0,
+      "unit": "U/L",
+      "ref_low": 44.0,
+      "ref_high": 147.0,
+      "raw_text": "Alkaline Phosphatase 92 U/L 44 - 147",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "Total Bilirubin",
+      "value": 0.9,
+      "unit": "mg/dL",
+      "ref_low": 0.1,
+      "ref_high": 1.2,
+      "raw_text": "Total Bilirubin 0.9 mg/dL 0.1 - 1.2",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "Albumin",
+      "value": 3.1,
+      "unit": "g/dL",
+      "ref_low": 3.5,
+      "ref_high": 5.0,
+      "raw_text": "Albumin 3.1 g/dL 3.5 - 5.0",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "GGT",
+      "value": 38.0,
+      "unit": "U/L",
+      "ref_low": 8.0,
+      "ref_high": 61.0,
+      "raw_text": "GGT 38 U/L 8 - 61",
+      "expected_flag": "Normal"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "patient_info_present": true,
+  "results": [
+    {
+      "test_name": "TSH",
+      "value": 0.18,
+      "unit": "uIU/mL",
+      "ref_low": 0.4,
+      "ref_high": 4.0,
+      "raw_text": "TSH 0.18 uIU/mL 0.40 - 4.00",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "Free T4",
+      "value": 2.4,
+      "unit": "ng/dL",
+      "ref_low": 0.8,
+      "ref_high": 1.8,
+      "raw_text": "Free T4 2.4 ng/dL 0.8 - 1.8",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "Free T3",
+      "value": 3.5,
+      "unit": "pg/mL",
+      "ref_low": 2.3,
+      "ref_high": 4.2,
+      "raw_text": "Free T3 3.5 pg/mL 2.3 - 4.2",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "Anti-TPO Antibodies",
+      "value": null,
+      "unit": "IU/mL",
+      "ref_low": null,
+      "ref_high": 34.0,
+      "raw_text": "Anti-TPO Antibodies <9.0 IU/mL <= 34",
+      "expected_flag": "Normal"
+    }
+  ]
+}

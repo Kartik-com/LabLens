@@ -1,0 +1,59 @@
+{
+  "patient_info_present": true,
+  "results": [
+    {
+      "test_name": "Hemoglobin",
+      "value": 10.8,
+      "unit": "g/dL",
+      "ref_low": 13.5,
+      "ref_high": 17.5,
+      "raw_text": "Hemoglobin 10.8 g/dL 13.5 - 17.5",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "WBC Count",
+      "value": 13.4,
+      "unit": "10^3/uL",
+      "ref_low": 4.0,
+      "ref_high": 11.0,
+      "raw_text": "WBC Count 13.4 10^3/uL 4.0 - 11.0",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "Platelets",
+      "value": 245.0,
+      "unit": "10^3/uL",
+      "ref_low": 150.0,
+      "ref_high": 400.0,
+      "raw_text": "Platelets 245 10^3/uL 150 - 400",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "RBC Count",
+      "value": 3.9,
+      "unit": "10^6/uL",
+      "ref_low": 4.5,
+      "ref_high": 5.9,
+      "raw_text": "RBC Count 3.9 10^6/uL 4.5 - 5.9",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "MCV",
+      "value": 88.0,
+      "unit": "fL",
+      "ref_low": 80.0,
+      "ref_high": 100.0,
+      "raw_text": "MCV 88.0 fL 80.0 - 100.0",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "CRP (High-Sens)",
+      "value": null,
+      "unit": "mg/L",
+      "ref_low": 0.0,
+      "ref_high": 5.0,
+      "raw_text": "CRP (High-Sens) <0.5 mg/L 0.0 - 5.0",
+      "expected_flag": "Normal"
+    }
+  ]
+}

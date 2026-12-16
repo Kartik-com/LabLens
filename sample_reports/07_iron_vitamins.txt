@@ -1,0 +1,8 @@
+BAYSIDE REFERENCE LAB
+Patient: Hannah Lin   DOB: 1991-03-14   Accession: BS-77412
+
+Test Name              Result      Unit      Reference Range
+Ferritin               <5          ng/mL     15 - 150
+Vitamin D (25-OH)      18.4        ng/mL     30 - 100
+Vitamin B12            >1000       pg/mL     200 - 900
+Serum Iron             74          ug/dL     60 - 170

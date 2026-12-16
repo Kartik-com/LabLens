@@ -1,0 +1,10 @@
+HARBORVIEW CLINICAL LABS
+Patient: Priya Nair | Patient ID: LP-44102 | Fasting Status: Yes
+Panel: Fasting Lipid Profile
+
+Test                    Value      Units     Reference Interval
+Total Cholesterol       242        mg/dL     < 200
+LDL Cholesterol         158        mg/dL     < 100
+HDL Cholesterol         36         mg/dL     40 - 60
+Triglycerides           135        mg/dL     < 150
+Non-HDL Cholesterol     206        mg/dL     < 130

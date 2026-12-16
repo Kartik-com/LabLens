@@ -1,0 +1,41 @@
+{
+  "patient_info_present": true,
+  "results": [
+    {
+      "test_name": "TSH",
+      "value": 5.8,
+      "unit": "uIU/mL",
+      "ref_low": 0.4,
+      "ref_high": 4.0,
+      "raw_text": "TSH 5.80 uIU/mL 0.40 - 4.00",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "Hemoglobin",
+      "value": 11.4,
+      "unit": "g/dL",
+      "ref_low": 12.0,
+      "ref_high": 15.5,
+      "raw_text": "Hemoglobin 11.4 g/dL 12.0 - 15.5",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "Glucose (Random)",
+      "value": 96.0,
+      "unit": "mg/dL",
+      "ref_low": 70.0,
+      "ref_high": 140.0,
+      "raw_text": "Glucose (Random) 96 mg/dL 70 - 140",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "Platelet Count",
+      "value": 142.0,
+      "unit": "10^3/uL",
+      "ref_low": 150.0,
+      "ref_high": 400.0,
+      "raw_text": "Platelet Count 142 10^3/uL 150 - 400",
+      "expected_flag": "Low"
+    }
+  ]
+}

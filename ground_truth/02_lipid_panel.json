@@ -1,0 +1,50 @@
+{
+  "patient_info_present": true,
+  "results": [
+    {
+      "test_name": "Total Cholesterol",
+      "value": 242.0,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 200.0,
+      "raw_text": "Total Cholesterol 242 mg/dL < 200",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "LDL Cholesterol",
+      "value": 158.0,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 100.0,
+      "raw_text": "LDL Cholesterol 158 mg/dL < 100",
+      "expected_flag": "High"
+    },
+    {
+      "test_name": "HDL Cholesterol",
+      "value": 36.0,
+      "unit": "mg/dL",
+      "ref_low": 40.0,
+      "ref_high": 60.0,
+      "raw_text": "HDL Cholesterol 36 mg/dL 40 - 60",
+      "expected_flag": "Low"
+    },
+    {
+      "test_name": "Triglycerides",
+      "value": 135.0,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 150.0,
+      "raw_text": "Triglycerides 135 mg/dL < 150",
+      "expected_flag": "Normal"
+    },
+    {
+      "test_name": "Non-HDL Cholesterol",
+      "value": 206.0,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 130.0,
+      "raw_text": "Non-HDL Cholesterol 206 mg/dL < 130",
+      "expected_flag": "High"
+    }
+  ]
+}

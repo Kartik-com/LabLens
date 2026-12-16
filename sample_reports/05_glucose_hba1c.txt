@@ -1,0 +1,9 @@
+DE-IDENTIFIED METABOLIC & GLYCEMIC PANEL
+Specimen Date: 2026-11-12
+
+Analyte                  Result    Unit              Reference Range
+Fasting Glucose          138       mg/dL             70 - 99
+HbA1c                    7.4       %                 4.0 - 5.6
+Creatinine               0.95      mg/dL             0.70 - 1.30
+eGFR                     >60       mL/min/1.73m2     >= 60
+Urine Microalbumin       22        mg/L              Not established

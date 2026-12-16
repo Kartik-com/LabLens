@@ -1,0 +1,8 @@
+*** RPT REPRINT *** PT: SAMUEL T. REYES  ||  ID# 00419-X
+COL DATE 11/14/26   SPEC: BLOOD/SERUM   [PAGE 1 OF 1]
+Hemoglobin A1c .... 6.1 %  [Ref 4.0-5.6]  *note: HPLC method
+Fasting Insulin   |  14.2   |   (ref: 2.6 - 24.9)  -- unit omitted on printout
+Uric   Acid  ::  8.3 mg/dL   Norm(3.4 to 7.0)
+Magnesium (Serum)   1.5   mg/dL
+   Reference Interval -> 1.7 - 2.2 mg/dL
+*** END OF REPORT - QC PASSED LOT#8812 ***

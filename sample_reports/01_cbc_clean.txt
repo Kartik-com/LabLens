@@ -1,0 +1,11 @@
+METRO DIAGNOSTICS LABORATORY
+Patient Name: Alex Morgan   DOB: 1984-07-19   ID: MD-90421
+Collected: 2026-11-10       Report: Complete Blood Count (CBC)
+
+Test Name             Result     Unit        Reference Range
+Hemoglobin            10.8       g/dL        13.5 - 17.5
+WBC Count             13.4       10^3/uL     4.0 - 11.0
+Platelets             245        10^3/uL     150 - 400
+RBC Count             3.9        10^6/uL     4.5 - 5.9
+MCV                   88.0       fL          80.0 - 100.0
+CRP (High-Sens)       <0.5       mg/L        0.0 - 5.0

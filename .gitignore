@@ -1,0 +1,19 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local model weights & environment files
+*.gguf
+*.bin
+*.safetensors
+.env
+.env.*
+
+# Streamlit & OS files
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
